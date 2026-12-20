@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Análisis Hidrocarburos",
+  "description": "Aplicación offline-first para el análisis químico de hidrocarburos en laboratorios de plantas termoeléctricas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

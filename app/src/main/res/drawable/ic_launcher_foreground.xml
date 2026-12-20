@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Beaker Chemical Flask outline with bold cyan/teal laboratory styling -->
+    <path
+        android:fillColor="#06B6D4"
+        android:pathData="M36,20 h36 v6 h-36 z" />
+    <path
+        android:fillColor="#E2E8F0"
+        android:pathData="M42,26 h24 v12 l16,38 c3,7 -2,14 -9,14 h-38 c-7,0 -12,-7 -9,-14 l16,-38 z M46,28 v10 l-16,38 c-1.5,3.5 1,7 4.5,7 h38 c3.5,0 6,-3.5 4.5,-7 l-16,-38 v-10 z" />
+    <!-- Hydrocarbon Droplet / fluid wave inside -->
+    <path
+        android:fillColor="#06B6D4"
+        android:pathData="M54,44 c-5,9 -5,19 0,26 c5,-7 5,-17 0,-26 z" />
+    <path
+        android:fillColor="#22D3EE"
+        android:pathData="M34,74 c1,3 4,5 8,5 h24 c4,0 7,-2 8,-5 z" />
+</vector>
